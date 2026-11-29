@@ -1,0 +1,1199 @@
+{
+ "benchmarks_2025": {
+  "ambassadors": {
+   "campaign_id": "C01",
+   "campaign": "Campus Ambassadors",
+   "s0": 42000.0,
+   "I0": 600,
+   "R0": 520,
+   "C0": 480,
+   "A0": 390,
+   "cpl": 70.0,
+   "p_reg": 0.8666666666666667,
+   "p_conf": 0.9230769230769231,
+   "p_show": 0.8125,
+   "cpa": 107.6923076923077
+  },
+  "paid_social": {
+   "campaign_id": "C02",
+   "campaign": "Paid Social",
+   "s0": 93000.0,
+   "I0": 960,
+   "R0": 680,
+   "C0": 580,
+   "A0": 340,
+   "cpl": 96.875,
+   "p_reg": 0.7083333333333334,
+   "p_conf": 0.8529411764705882,
+   "p_show": 0.5862068965517241,
+   "cpa": 273.52941176470586
+  },
+  "creators": {
+   "campaign_id": "C03",
+   "campaign": "Creator Partners",
+   "s0": 61000.0,
+   "I0": 490,
+   "R0": 350,
+   "C0": 290,
+   "A0": 175,
+   "cpl": 124.48979591836735,
+   "p_reg": 0.7142857142857143,
+   "p_conf": 0.8285714285714286,
+   "p_show": 0.603448275862069,
+   "cpa": 348.57142857142856
+  },
+  "college_partners": {
+   "campaign_id": "C04",
+   "campaign": "College Partnerships",
+   "s0": 31000.0,
+   "I0": 500,
+   "R0": 450,
+   "C0": 420,
+   "A0": 385,
+   "cpl": 62.0,
+   "p_reg": 0.9,
+   "p_conf": 0.9333333333333333,
+   "p_show": 0.9166666666666666,
+   "cpa": 80.51948051948052
+  },
+  "referrals": {
+   "campaign_id": "C05",
+   "campaign": "Student Referrals",
+   "s0": 19500.0,
+   "I0": 410,
+   "R0": 350,
+   "C0": 320,
+   "A0": 275,
+   "cpl": 47.5609756097561,
+   "p_reg": 0.8536585365853658,
+   "p_conf": 0.9142857142857143,
+   "p_show": 0.859375,
+   "cpa": 70.9090909090909
+  },
+  "organic": {
+   "campaign_id": "C06",
+   "campaign": "Organic Search",
+   "s0": 14000.0,
+   "I0": 290,
+   "R0": 250,
+   "C0": 225,
+   "A0": 195,
+   "cpl": 48.275862068965516,
+   "p_reg": 0.8620689655172413,
+   "p_conf": 0.9,
+   "p_show": 0.8666666666666667,
+   "cpa": 71.7948717948718
+  },
+  "community": {
+   "campaign_id": "C07",
+   "campaign": "Community Groups",
+   "s0": 16000.0,
+   "I0": 250,
+   "R0": 200,
+   "C0": 185,
+   "A0": 165,
+   "cpl": 64.0,
+   "p_reg": 0.8,
+   "p_conf": 0.925,
+   "p_show": 0.8918918918918919,
+   "cpa": 96.96969696969697
+  }
+ },
+ "walkin_ratio": 0.06493506493506493,
+ "total_attendees_2025": 2050,
+ "spend_2025_event_day": 276500.0,
+ "day_unique_2025": {
+  "2025-04-12": 1430,
+  "2025-04-13": 1345
+ },
+ "research": {
+  "aishe_round": "2023-24",
+  "bengaluru_urban_colleges": 1148,
+  "karnataka_avg_enrolment_per_college": 433,
+  "namma_metro_km_nov_2026": 103.6,
+  "crowd_bill_threshold": 5000,
+  "reminder_noshow_reduction_review": 0.29,
+  "whatsapp_utility_inr_per_msg": 0.115
+ },
+ "scenarios": {
+  "base": {
+   "assumptions": {
+    "budget": {
+     "college_partners": 130000,
+     "referrals": 55000,
+     "ambassadors": 80000,
+     "community": 30000,
+     "paid_social": 50000,
+     "creators": 10000,
+     "organic": 15000,
+     "showup_engine": 15000
+    },
+    "beta": {
+     "college_partners": 0.8,
+     "referrals": 0.7,
+     "ambassadors": 0.8,
+     "community": 0.75,
+     "paid_social": 0.85,
+     "creators": 0.85,
+     "organic": 0.5
+    },
+    "market_depth": 1.0,
+    "noshow_reduction": 0.15,
+    "reg_uplift_paid": 0.0,
+    "referral_k": 0.0
+   },
+   "channels": {
+    "college_partners": {
+     "spend": 130000,
+     "identified": 1574.1109177400876,
+     "cpl": 82.58630223252489,
+     "p_reg": 0.9,
+     "registrations": 1416.6998259660788,
+     "p_conf": 0.9333333333333333,
+     "confirmed": 1322.2531709016737,
+     "p_show": 0.9291666666666666,
+     "attended": 1228.5935712961384
+    },
+    "referrals": {
+     "spend": 55000,
+     "identified": 847.2537727915803,
+     "cpl": 64.91561532831284,
+     "p_reg": 0.8536585365853658,
+     "registrations": 723.2654157976905,
+     "p_conf": 0.9142857142857143,
+     "confirmed": 661.2712373007456,
+     "p_show": 0.88046875,
+     "attended": 582.2286597171409
+    },
+    "ambassadors": {
+     "spend": 80000,
+     "identified": 1004.6708639821081,
+     "cpl": 79.62806812463181,
+     "p_reg": 0.8666666666666667,
+     "registrations": 870.7147487844937,
+     "p_conf": 0.9230769230769231,
+     "confirmed": 803.7366911856866,
+     "p_show": 0.840625,
+     "attended": 675.6411560279678
+    },
+    "community": {
+     "spend": 30000,
+     "identified": 400.5815684964694,
+     "cpl": 74.89111421826291,
+     "p_reg": 0.8,
+     "registrations": 320.46525479717553,
+     "p_conf": 0.925,
+     "confirmed": 296.4303606873874,
+     "p_show": 0.9081081081081083,
+     "attended": 269.1908140296275
+    },
+    "paid_social": {
+     "spend": 50000,
+     "identified": 566.4808466344609,
+     "cpl": 88.26423752375166,
+     "p_reg": 0.7083333333333334,
+     "registrations": 401.2572663660765,
+     "p_conf": 0.8529411764705882,
+     "confirmed": 342.24884484165347,
+     "p_show": 0.6482758620689655,
+     "attended": 221.8716649318305
+    },
+    "creators": {
+     "spend": 10000,
+     "identified": 105.35756391186719,
+     "cpl": 94.91487491458244,
+     "p_reg": 0.7142857142857143,
+     "registrations": 75.25540279419086,
+     "p_conf": 0.8285714285714286,
+     "confirmed": 62.354476600901,
+     "p_show": 0.6629310344827586,
+     "attended": 41.336717677666265
+    },
+    "organic": {
+     "spend": 15000,
+     "identified": 300.1785183139241,
+     "cpl": 49.97026464203255,
+     "p_reg": 0.8620689655172413,
+     "registrations": 258.77458475338284,
+     "p_conf": 0.9,
+     "confirmed": 232.89712627804457,
+     "p_show": 0.8866666666666667,
+     "attended": 206.50211863319953
+    }
+   },
+   "totals": {
+    "spend": 385000,
+    "identified": 4798.634051870497,
+    "registrations": 4066.4324992590887,
+    "confirmed": 3721.1919077960924,
+    "attended_registered": 3225.364702313571,
+    "walk_ins": 209.4392663839981,
+    "attendees": 3434.803968697569,
+    "cpa": 112.08791054995397
+   },
+   "marginal_cpa_next_10k": {
+    "college_partners": 125.13426365195313,
+    "referrals": 130.0133657394884,
+    "ambassadors": 140.65863062990954,
+    "community": 144.85999629311456,
+    "paid_social": 252.48265264634279,
+    "creators": 283.0709759862945,
+    "organic": 156.26713756125292
+   },
+   "waterfall": [
+    {
+     "step": "2025 plan re-run (counterfactual)",
+     "attendees": 2050.0,
+     "increment": 0.0,
+     "spend": 276500.0
+    },
+    {
+     "step": "Stop: cut broad digital prospecting",
+     "attendees": 1762.574569823342,
+     "increment": -287.425430176658,
+     "spend": 183500.0
+    },
+    {
+     "step": "S1 College Partnerships (Campus Cup)",
+     "attendees": 2643.3455223702135,
+     "increment": 880.7709525468715,
+     "spend": 282500.0
+    },
+    {
+     "step": "S2 Squad Pass Referrals",
+     "attendees": 2955.6696457927715,
+     "increment": 312.32412342255793,
+     "spend": 318000.0
+    },
+    {
+     "step": "S3 Campus Captains & Clubs",
+     "attendees": 3341.623302121022,
+     "increment": 385.9536563282504,
+     "spend": 370000
+    },
+    {
+     "step": "S5 Pay-for-results Digital (one-step form)",
+     "attendees": 3341.623302121022,
+     "increment": 0.0,
+     "spend": 370000
+    },
+    {
+     "step": "S4 Show-up Engine",
+     "attendees": 3434.803968697569,
+     "increment": 93.18066657654708,
+     "spend": 385000
+    },
+    {
+     "step": "Bengaluru market depth (not credited)",
+     "attendees": 3434.803968697569,
+     "increment": 0.0,
+     "spend": 385000
+    }
+   ],
+   "capacity": {
+    "max_day_unique_visitors": 2395.9852074329383,
+    "identified_share_of_addressable": 0.009653567710629385,
+    "addressable_students_point": 497084,
+    "partner_colleges_needed_at_25_regs": 56.667993038643154,
+    "partner_college_share_of_city": 0.049362363274079404,
+    "partnership_managers_at_15_colleges": 3.7778662025762104,
+    "ambassadors_needed_at_10_regs": 87.07147487844938,
+    "peak_concurrent_at_60pct_of_day": 1437.591124459763,
+    "whatsapp_cost_5_msgs_per_reg": 2338.198687073976
+   }
+  },
+  "stretch": {
+   "assumptions": {
+    "budget": {
+     "college_partners": 175000,
+     "referrals": 75000,
+     "ambassadors": 95000,
+     "community": 35000,
+     "paid_social": 50000,
+     "creators": 10000,
+     "organic": 15000,
+     "showup_engine": 20000
+    },
+    "beta": {
+     "college_partners": 0.8,
+     "referrals": 0.7,
+     "ambassadors": 0.8,
+     "community": 0.75,
+     "paid_social": 0.85,
+     "creators": 0.85,
+     "organic": 0.5
+    },
+    "market_depth": 1.0,
+    "noshow_reduction": 0.25,
+    "reg_uplift_paid": 0.05,
+    "referral_k": 0.08
+   },
+   "channels": {
+    "college_partners": {
+     "spend": 175000,
+     "identified": 1996.692047519211,
+     "cpl": 87.6449626858727,
+     "p_reg": 0.9,
+     "registrations": 1797.0228427672898,
+     "p_conf": 0.9333333333333333,
+     "confirmed": 1677.2213199161372,
+     "p_show": 0.9375,
+     "attended": 1572.3949874213786
+    },
+    "referrals": {
+     "spend": 75000,
+     "identified": 1314.725900567315,
+     "cpl": 71.24571516059413,
+     "p_reg": 0.8536585365853658,
+     "registrations": 1122.3269882891711,
+     "p_conf": 0.9142857142857143,
+     "confirmed": 1026.1275321500993,
+     "p_show": 0.89453125,
+     "attended": 917.9031439936435,
+     "squad_pass_extra_attended": 182.94238516038044
+    },
+    "ambassadors": {
+     "spend": 95000,
+     "identified": 1152.7382452181164,
+     "cpl": 82.4124647499871,
+     "p_reg": 0.8666666666666667,
+     "registrations": 999.0398125223676,
+     "p_conf": 0.9230769230769231,
+     "confirmed": 922.1905961744932,
+     "p_show": 0.859375,
+     "attended": 792.5075435874551
+    },
+    "community": {
+     "spend": 35000,
+     "identified": 449.6773934849435,
+     "cpl": 77.83357693112919,
+     "p_reg": 0.8,
+     "registrations": 359.7419147879548,
+     "p_conf": 0.925,
+     "confirmed": 332.7612711788582,
+     "p_show": 0.918918918918919,
+     "attended": 305.7806275697616
+    },
+    "paid_social": {
+     "spend": 50000,
+     "identified": 566.4808466344609,
+     "cpl": 88.26423752375166,
+     "p_reg": 0.7583333333333334,
+     "registrations": 429.5813086977996,
+     "p_conf": 0.8529411764705882,
+     "confirmed": 366.40758683047613,
+     "p_show": 0.689655172413793,
+     "attended": 252.69488746929386
+    },
+    "creators": {
+     "spend": 10000,
+     "identified": 105.35756391186719,
+     "cpl": 94.91487491458244,
+     "p_reg": 0.7642857142857143,
+     "registrations": 80.52328098978421,
+     "p_conf": 0.8285714285714286,
+     "confirmed": 66.71928996296407,
+     "p_show": 0.7025862068965517,
+     "attended": 46.8760528619101
+    },
+    "organic": {
+     "spend": 15000,
+     "identified": 300.1785183139241,
+     "cpl": 49.97026464203255,
+     "p_reg": 0.8620689655172413,
+     "registrations": 258.77458475338284,
+     "p_conf": 0.9,
+     "confirmed": 232.89712627804457,
+     "p_show": 0.9,
+     "attended": 209.60741365024012
+    }
+   },
+   "totals": {
+    "spend": 475000,
+    "identified": 5885.850515649838,
+    "registrations": 5047.01073280775,
+    "confirmed": 4624.324722491073,
+    "attended_registered": 4097.7646565536825,
+    "walk_ins": 266.0886140619274,
+    "attendees": 4363.85327061561,
+    "cpa": 108.84875602909344
+   },
+   "marginal_cpa_next_10k": {
+    "college_partners": 122.2303359570437,
+    "referrals": 139.5321035585918,
+    "ambassadors": 131.3104100709336,
+    "community": 148.05270699956654,
+    "paid_social": 221.68531809278383,
+    "creators": 249.62052695769242,
+    "organic": 153.9520688566415
+   },
+   "waterfall": [
+    {
+     "step": "2025 plan re-run (counterfactual)",
+     "attendees": 2050.0,
+     "increment": 0.0,
+     "spend": 276500.0
+    },
+    {
+     "step": "Stop: cut broad digital prospecting",
+     "attendees": 1762.574569823342,
+     "increment": -287.425430176658,
+     "spend": 183500.0
+    },
+    {
+     "step": "S1 College Partnerships (Campus Cup)",
+     "attendees": 2989.862048789095,
+     "increment": 1227.2874789657528,
+     "spend": 327500.0
+    },
+    {
+     "step": "S2 Squad Pass Referrals",
+     "attendees": 3604.02849643772,
+     "increment": 614.1664476486253,
+     "spend": 383000.0
+    },
+    {
+     "step": "S3 Campus Captains & Clubs",
+     "attendees": 4159.049237577836,
+     "increment": 555.0207411401157,
+     "spend": 455000
+    },
+    {
+     "step": "S5 Pay-for-results Digital (one-step form)",
+     "attendees": 4176.935844611861,
+     "increment": 17.886607034025474,
+     "spend": 455000
+    },
+    {
+     "step": "S4 Show-up Engine",
+     "attendees": 4363.85327061561,
+     "increment": 186.91742600374891,
+     "spend": 475000
+    },
+    {
+     "step": "Bengaluru market depth (not credited)",
+     "attendees": 4363.85327061561,
+     "increment": 0.0,
+     "spend": 475000
+    }
+   ],
+   "capacity": {
+    "max_day_unique_visitors": 3044.05374486845,
+    "identified_share_of_addressable": 0.011840756322170574,
+    "addressable_students_point": 497084,
+    "partner_colleges_needed_at_25_regs": 71.88091371069159,
+    "partner_college_share_of_city": 0.06261403633335504,
+    "partnership_managers_at_15_colleges": 4.792060914046106,
+    "ambassadors_needed_at_10_regs": 99.90398125223676,
+    "peak_concurrent_at_60pct_of_day": 1826.43224692107,
+    "whatsapp_cost_5_msgs_per_reg": 2902.0311713644564
+   }
+  }
+ },
+ "frontier": {
+  "base": {
+   "curve": [
+    {
+     "budget": 25000,
+     "attendees": 261.4410139005508,
+     "marginal_cpa": 55.59308410188277
+    },
+    {
+     "budget": 50000,
+     "attendees": 638.6852724393162,
+     "marginal_cpa": 76.0936615786832
+    },
+    {
+     "budget": 75000,
+     "attendees": 938.3366720624537,
+     "marginal_cpa": 87.86739786050332
+    },
+    {
+     "budget": 100000,
+     "attendees": 1209.441405578609,
+     "marginal_cpa": 95.24649877473414
+    },
+    {
+     "budget": 125000,
+     "attendees": 1461.0242079826628,
+     "marginal_cpa": 102.07439848720499
+    },
+    {
+     "budget": 150000,
+     "attendees": 1700.017045882952,
+     "marginal_cpa": 106.84330447258831
+    },
+    {
+     "budget": 175000,
+     "attendees": 1928.9223406074832,
+     "marginal_cpa": 111.20625589678659
+    },
+    {
+     "budget": 200000,
+     "attendees": 2149.371779769981,
+     "marginal_cpa": 115.07038208572659
+    },
+    {
+     "budget": 225000,
+     "attendees": 2363.190880141308,
+     "marginal_cpa": 118.30674413033594
+    },
+    {
+     "budget": 250000,
+     "attendees": 2571.6330904053166,
+     "marginal_cpa": 121.45346593295912
+    },
+    {
+     "budget": 275000,
+     "attendees": 2774.8804315854627,
+     "marginal_cpa": 124.05963537647412
+    },
+    {
+     "budget": 300000,
+     "attendees": 2973.7831853992407,
+     "marginal_cpa": 127.13678261514103
+    },
+    {
+     "budget": 325000,
+     "attendees": 3168.7223704423545,
+     "marginal_cpa": 129.2632285340109
+    },
+    {
+     "budget": 350000,
+     "attendees": 3360.2357356973644,
+     "marginal_cpa": 131.5980643040584
+    },
+    {
+     "budget": 375000,
+     "attendees": 3548.7616701424645,
+     "marginal_cpa": 133.81659017802585
+    },
+    {
+     "budget": 400000,
+     "attendees": 3734.380898280956,
+     "marginal_cpa": 135.49136364952835
+    },
+    {
+     "budget": 425000,
+     "attendees": 3917.5052838813695,
+     "marginal_cpa": 137.50673555062198
+    },
+    {
+     "budget": 450000,
+     "attendees": 4098.11704860845,
+     "marginal_cpa": 139.36354013806766
+    },
+    {
+     "budget": 475000,
+     "attendees": 4276.341249435553,
+     "marginal_cpa": 141.0882838167146
+    },
+    {
+     "budget": 500000,
+     "attendees": 4452.603605518496,
+     "marginal_cpa": 142.53088947683685
+    },
+    {
+     "budget": 525000,
+     "attendees": 4626.885363183051,
+     "marginal_cpa": 144.14639733338294
+    },
+    {
+     "budget": 550000,
+     "attendees": 4799.275149479043,
+     "marginal_cpa": 145.6925692896641
+    },
+    {
+     "budget": 575000,
+     "attendees": 4969.874047720444,
+     "marginal_cpa": 147.17576173381326
+    },
+    {
+     "budget": 600000,
+     "attendees": 5138.73505016483,
+     "marginal_cpa": 148.70497561643137
+    },
+    {
+     "budget": 625000,
+     "attendees": 5306.077613124993,
+     "marginal_cpa": 149.97447154649205
+    },
+    {
+     "budget": 650000,
+     "attendees": 5471.852552347812,
+     "marginal_cpa": 151.2989622430398
+    },
+    {
+     "budget": 675000,
+     "attendees": 5636.238254420236,
+     "marginal_cpa": 152.57863468221714
+    },
+    {
+     "budget": 700000,
+     "attendees": 5799.343801501664,
+     "marginal_cpa": 153.8167632191009
+    }
+   ],
+   "same_as_2025_spend": {
+    "budget": 275000,
+    "attendees": 2774.8804315854627,
+    "marginal_cpa": 124.05963537647412,
+    "alloc": {
+     "college_partners": 130000.0,
+     "referrals": 52500.0,
+     "ambassadors": 45000.0,
+     "community": 20000.0,
+     "paid_social": 0.0,
+     "creators": 0.0,
+     "organic": 12500.0
+    }
+   },
+   "2025_approved_budget": {
+    "budget": 300000,
+    "attendees": 2973.7831853992407,
+    "marginal_cpa": 127.13678261514103,
+    "alloc": {
+     "college_partners": 145000.0,
+     "referrals": 55000.0,
+     "ambassadors": 52500.0,
+     "community": 20000.0,
+     "paid_social": 0.0,
+     "creators": 0.0,
+     "organic": 12500.0
+    }
+   },
+   "base_budget": {
+    "budget": 385000,
+    "attendees": 3623.3168227534034,
+    "marginal_cpa": 134.51816931600086,
+    "alloc": {
+     "college_partners": 195000.0,
+     "referrals": 67500.0,
+     "ambassadors": 67500.0,
+     "community": 25000.0,
+     "paid_social": 0.0,
+     "creators": 0.0,
+     "organic": 15000.0
+    }
+   },
+   "stretch_budget": {
+    "budget": 475000,
+    "attendees": 4276.341249435553,
+    "marginal_cpa": 141.0882838167146,
+    "alloc": {
+     "college_partners": 245000.0,
+     "referrals": 77500.0,
+     "ambassadors": 87500.0,
+     "community": 32500.0,
+     "paid_social": 2500.0,
+     "creators": 0.0,
+     "organic": 15000.0
+    }
+   },
+   "budget_where_marginal_cpa_exceeds_150": {
+    "budget": 627500,
+    "attendees": 5322.7222552173025
+   },
+   "budget_where_marginal_cpa_exceeds_200": null,
+   "budget_where_marginal_cpa_exceeds_274": null,
+   "plan_total": 3434.803968697569
+  },
+  "stretch": {
+   "curve": [
+    {
+     "budget": 25000,
+     "attendees": 163.50578690611178,
+     "marginal_cpa": 34.54121484309559
+    },
+    {
+     "budget": 50000,
+     "attendees": 598.9724676478633,
+     "marginal_cpa": 67.78648871660843
+    },
+    {
+     "budget": 75000,
+     "attendees": 927.4497037955716,
+     "marginal_cpa": 81.49866795798809
+    },
+    {
+     "budget": 100000,
+     "attendees": 1221.3891986024942,
+     "marginal_cpa": 88.2793646272938
+    },
+    {
+     "budget": 125000,
+     "attendees": 1494.0678966199596,
+     "marginal_cpa": 93.94324454501212
+    },
+    {
+     "budget": 150000,
+     "attendees": 1752.034683348277,
+     "marginal_cpa": 99.31784098375289
+    },
+    {
+     "budget": 175000,
+     "attendees": 1998.675325270277,
+     "marginal_cpa": 102.65864361945101
+    },
+    {
+     "budget": 200000,
+     "attendees": 2237.022012493169,
+     "marginal_cpa": 106.704129358968
+    },
+    {
+     "budget": 225000,
+     "attendees": 2467.8019764955366,
+     "marginal_cpa": 110.00218082232664
+    },
+    {
+     "budget": 250000,
+     "attendees": 2692.288960274798,
+     "marginal_cpa": 112.55175676611029
+    },
+    {
+     "budget": 275000,
+     "attendees": 2911.4201831142013,
+     "marginal_cpa": 115.1847947551971
+    },
+    {
+     "budget": 300000,
+     "attendees": 3125.9141796086437,
+     "marginal_cpa": 117.65979303652901
+    },
+    {
+     "budget": 325000,
+     "attendees": 3336.6336987401382,
+     "marginal_cpa": 119.57401519610445
+    },
+    {
+     "budget": 350000,
+     "attendees": 3543.5733908985712,
+     "marginal_cpa": 121.84042922203125
+    },
+    {
+     "budget": 375000,
+     "attendees": 3747.1001488271872,
+     "marginal_cpa": 123.72499891292182
+    },
+    {
+     "budget": 400000,
+     "attendees": 3947.4226704747734,
+     "marginal_cpa": 125.60764274536439
+    },
+    {
+     "budget": 425000,
+     "attendees": 4144.845793564011,
+     "marginal_cpa": 127.38374519617233
+    },
+    {
+     "budget": 450000,
+     "attendees": 4339.675804055081,
+     "marginal_cpa": 128.93948691530596
+    },
+    {
+     "budget": 475000,
+     "attendees": 4532.160955780039,
+     "marginal_cpa": 130.40375321511726
+    },
+    {
+     "budget": 500000,
+     "attendees": 4722.342222484559,
+     "marginal_cpa": 132.18904115363114
+    },
+    {
+     "budget": 525000,
+     "attendees": 4910.3010539409715,
+     "marginal_cpa": 133.5445537001807
+    },
+    {
+     "budget": 550000,
+     "attendees": 5096.2956971553,
+     "marginal_cpa": 135.04212848761972
+    },
+    {
+     "budget": 575000,
+     "attendees": 5280.277389080065,
+     "marginal_cpa": 136.4185254122768
+    },
+    {
+     "budget": 600000,
+     "attendees": 5462.558779685856,
+     "marginal_cpa": 137.672678222201
+    },
+    {
+     "budget": 625000,
+     "attendees": 5643.035693533597,
+     "marginal_cpa": 139.11892837685627
+    },
+    {
+     "budget": 650000,
+     "attendees": 5822.020007421974,
+     "marginal_cpa": 140.21284824252166
+    },
+    {
+     "budget": 675000,
+     "attendees": 5999.52974634444,
+     "marginal_cpa": 141.46661371915386
+    },
+    {
+     "budget": 700000,
+     "attendees": 6175.574296525972,
+     "marginal_cpa": 142.5843344588565
+    }
+   ],
+   "same_as_2025_spend": {
+    "budget": 275000,
+    "attendees": 2911.4201831142013,
+    "marginal_cpa": 115.1847947551971,
+    "alloc": {
+     "college_partners": 135000.0,
+     "referrals": 42500.0,
+     "ambassadors": 52500.0,
+     "community": 15000.0,
+     "paid_social": 0.0,
+     "creators": 0.0,
+     "organic": 10000.0
+    }
+   },
+   "2025_approved_budget": {
+    "budget": 300000,
+    "attendees": 3125.9141796086437,
+    "marginal_cpa": 117.65979303652901,
+    "alloc": {
+     "college_partners": 150000.0,
+     "referrals": 45000.0,
+     "ambassadors": 57500.0,
+     "community": 15000.0,
+     "paid_social": 0.0,
+     "creators": 0.0,
+     "organic": 12500.0
+    }
+   },
+   "base_budget": {
+    "budget": 385000,
+    "attendees": 3827.6368940051657,
+    "marginal_cpa": 124.39013058653094,
+    "alloc": {
+     "college_partners": 197500.0,
+     "referrals": 55000.0,
+     "ambassadors": 77500.0,
+     "community": 20000.0,
+     "paid_social": 2500.0,
+     "creators": 0.0,
+     "organic": 12500.0
+    }
+   },
+   "stretch_budget": {
+    "budget": 475000,
+    "attendees": 4532.160955780039,
+    "marginal_cpa": 130.40375321511726,
+    "alloc": {
+     "college_partners": 250000.0,
+     "referrals": 65000.0,
+     "ambassadors": 97500.0,
+     "community": 25000.0,
+     "paid_social": 2500.0,
+     "creators": 0.0,
+     "organic": 15000.0
+    }
+   },
+   "budget_where_marginal_cpa_exceeds_150": null,
+   "budget_where_marginal_cpa_exceeds_200": null,
+   "budget_where_marginal_cpa_exceeds_274": null,
+   "plan_total": 4363.85327061561
+  }
+ },
+ "deck": {
+  "path": {
+   "y2025": {
+    "budget": 276500.0,
+    "attendees": 2050
+   },
+   "same_money_base_mix": {
+    "budget": 276500.0,
+    "attendees": 2669.433029724539
+   },
+   "same_money_best_mix_2025_economics": {
+    "budget": 276500.0,
+    "attendees": 2856.6363267305564
+   },
+   "base": {
+    "budget": 385000,
+    "attendees": 3434.803968697569,
+    "inr_per_extra_vs_same_money": 141.76132705741958
+   },
+   "stretch": {
+    "budget": 475000,
+    "attendees": 4363.85327061561,
+    "inr_per_extra_vs_base": 96.87322278181918,
+    "tranche_only_base_levers": 4077.567263444676,
+    "from_tested_levers": 286.2860071709342
+   },
+   "beyond_stretch_plus_1L": {
+    "budget": 575000,
+    "attendees": 5020.255913698609,
+    "avg_inr_per_extra": 152.3455169685468,
+    "last_marginal_inr": 164.82526249896492,
+    "spend_multiple_vs_2025": {
+     "ambassadors": 2.261904761904762,
+     "paid_social": 0.5376344086021505,
+     "creators": 0.16393442622950818,
+     "college_partners": 5.645161290322581,
+     "referrals": 7.17948717948718,
+     "organic": 1.6071428571428572,
+     "community": 3.90625
+    },
+    "uncapped_attendees": 5148.5518810865615,
+    "uncapped_last_marginal_inr": 132.18904115363114
+   }
+  },
+  "hurdle_inr": {
+   "value": 150,
+   "basis": "cost of the next attendee at the stretch budget within capacity",
+   "marginal_at_stretch_capped": 155.1099214570979
+  },
+  "plan_vs_capped_best_mix": {
+   "base": {
+    "plan": 3434.803968697569,
+    "best": 3581.879534024664,
+    "share": 0.9589389972694481,
+    "best_alloc": {
+     "college_partners": 130000.0,
+     "referrals": 100000.0,
+     "ambassadors": 80000.0,
+     "community": 40000.0,
+     "paid_social": 2500.0,
+     "creators": 0.0,
+     "organic": 17500.0,
+     "showup_engine": 15000
+    }
+   },
+   "stretch": {
+    "plan": 4363.85327061561,
+    "best": 4458.066708358725,
+    "share": 0.9788667501169357,
+    "best_alloc": {
+     "college_partners": 175000.0,
+     "referrals": 112500.0,
+     "ambassadors": 95000.0,
+     "community": 47500.0,
+     "paid_social": 5000.0,
+     "creators": 0.0,
+     "organic": 20000.0,
+     "showup_engine": 20000
+    }
+   },
+   "digital_kept_inr": 60000
+  },
+  "showup_decomposition_base": {
+   "y2025": 0.77,
+   "mix_only": 0.8432421281807624,
+   "with_s4": 0.866755808953648,
+   "mix_pts": 7.324212818076237,
+   "s4_pts": 2.3513680772885626
+  },
+  "s4_inr_per_extra_attendee": {
+   "base": 160.97759922845836,
+   "stretch": 106.99911949139974
+  }
+ },
+ "timing_2025": {
+  "W-12": 0.0,
+  "W-11": 0.009642857142857142,
+  "W-10": 0.04214285714285714,
+  "W-9": 0.11321428571428571,
+  "W-8": 0.20964285714285713,
+  "W-7": 0.31535714285714284,
+  "W-6": 0.4085714285714286,
+  "W-5": 0.4717857142857143,
+  "W-4": 0.5578571428571428,
+  "W-3": 0.675,
+  "W-2": 0.8010714285714285,
+  "W-1": 0.9217857142857143,
+  "W-0": 1.0,
+  "T-3d": 0.9857142857142858
+ },
+ "tests": {
+  "S4": {
+   "holdout": 366.80320233990057,
+   "treated": 3301.228821059105,
+   "baseline_showup": 0.77,
+   "mde_pts": 6.48899732795281,
+   "plan_effect_pts": {
+    "base": 3.4499999999999997,
+    "stretch": 5.75
+   },
+   "holdout_cost_attendees": {
+    "base": 12.654710480726568,
+    "stretch": 26.210011909261905
+   }
+  },
+  "S5": {
+   "baseline_id_to_reg": 0.7103448275862069,
+   "identified_per_arm_season": 335.91920527316404,
+   "mde_pts": 9.80570818904612,
+   "plan_uplift_pts": 5.0,
+   "per_arm_needed_for_plan_uplift": 1218.0824595938168
+  },
+  "S2": {
+   "k_control_2025": 0.125,
+   "per_arm_at_W-6": 641.1892672938884,
+   "se": 0.030808663015213986,
+   "mde_k": 0.08631355030342351,
+   "plan_dk": 0.08,
+   "power_at_plan": 0.7378308203404518,
+   "significance_cutoff_dk": 0.060384979509819414,
+   "variance_assumption": "control variance = 1.5 x mean; squads of 4 add 9q(1-q) with q = plan k / 3"
+  }
+ },
+ "sensitivity_base": [
+  {
+   "beta_shift": -0.2,
+   "noshow_reduction": 0.0,
+   "attendees": 2831.9240596966706,
+   "cpa": 135.9499731928679
+  },
+  {
+   "beta_shift": -0.2,
+   "noshow_reduction": 0.15,
+   "attendees": 2919.062070725911,
+   "cpa": 131.89167981764032
+  },
+  {
+   "beta_shift": -0.2,
+   "noshow_reduction": 0.25,
+   "attendees": 2977.154078078738,
+   "cpa": 129.31813063852374
+  },
+  {
+   "beta_shift": -0.1,
+   "noshow_reduction": 0.0,
+   "attendees": 3069.21987297491,
+   "cpa": 125.43904181971497
+  },
+  {
+   "beta_shift": -0.1,
+   "noshow_reduction": 0.15,
+   "attendees": 3158.9697361186127,
+   "cpa": 121.8751783526248
+  },
+  {
+   "beta_shift": -0.1,
+   "noshow_reduction": 0.25,
+   "attendees": 3218.8029782144145,
+   "cpa": 119.60968179965253
+  },
+  {
+   "beta_shift": 0.0,
+   "noshow_reduction": 0.0,
+   "attendees": 3341.623302121022,
+   "cpa": 115.21346519089381
+  },
+  {
+   "beta_shift": 0.0,
+   "noshow_reduction": 0.15,
+   "attendees": 3434.803968697569,
+   "cpa": 112.08791054995397
+  },
+  {
+   "beta_shift": 0.0,
+   "noshow_reduction": 0.25,
+   "attendees": 3496.924413081934,
+   "cpa": 110.09674631791343
+  },
+  {
+   "beta_shift": 0.1,
+   "noshow_reduction": 0.0,
+   "attendees": 3653.2595584327332,
+   "cpa": 105.38533981559387
+  },
+  {
+   "beta_shift": 0.1,
+   "noshow_reduction": 0.15,
+   "attendees": 3750.73034105204,
+   "cpa": 102.64667544508454
+  },
+  {
+   "beta_shift": 0.1,
+   "noshow_reduction": 0.25,
+   "attendees": 3815.7108627982443,
+   "cpa": 100.8986303846044
+  }
+ ],
+ "scoring": {
+  "weights": {
+   "impact": 0.35,
+   "efficiency": 0.2,
+   "evidence": 0.2,
+   "speed": 0.1,
+   "risk": 0.15
+  },
+  "strategies": {
+   "S1": {
+    "criteria": {
+     "impact": 5,
+     "efficiency": 5,
+     "evidence": 5,
+     "speed": 2,
+     "risk": 3
+    },
+    "score": 4.4,
+    "incremental_base": 880.7709525468715,
+    "incremental_stretch": 1227.2874789657528,
+    "extra_spend_base": 99000.0
+   },
+   "S2": {
+    "criteria": {
+     "impact": 4,
+     "efficiency": 5,
+     "evidence": 4,
+     "speed": 3,
+     "risk": 3
+    },
+    "score": 3.95,
+    "incremental_base": 312.32412342255793,
+    "incremental_stretch": 614.1664476486253,
+    "extra_spend_base": 35500.0
+   },
+   "S3": {
+    "criteria": {
+     "impact": 4,
+     "efficiency": 4,
+     "evidence": 4,
+     "speed": 3,
+     "risk": 3
+    },
+    "score": 3.75,
+    "incremental_base": 385.9536563282504,
+    "incremental_stretch": 555.0207411401157,
+    "extra_spend_base": 52000.0
+   },
+   "S4": {
+    "criteria": {
+     "impact": 2,
+     "efficiency": 3,
+     "evidence": 3,
+     "speed": 4,
+     "risk": 5
+    },
+    "score": 3.05,
+    "incremental_base": 93.18066657654708,
+    "incremental_stretch": 186.91742600374891,
+    "extra_spend_base": 15000
+   },
+   "S5": {
+    "criteria": {
+     "impact": 1,
+     "efficiency": 2,
+     "evidence": 3,
+     "speed": 5,
+     "risk": 3
+    },
+    "score": 2.3,
+    "incremental_base": 0.0,
+    "incremental_stretch": 17.886607034025474,
+    "extra_spend_base": 75000
+   }
+  }
+ }
+}

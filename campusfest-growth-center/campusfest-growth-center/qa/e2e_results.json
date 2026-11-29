@@ -1,0 +1,237 @@
+[
+ {
+  "test": "Overview shows 2,050 verified attendees and 93.2% achievement",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Duplicate campaign name rejected",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "End-before-start rejected",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "New campaign C08 created and listed",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Paid Social budget edited to \u20b980,000 shows over-budget",
+  "pass": true,
+  "detail": "Paid Social | C02 \u00b7 paid_social \u00b7 completed | \tArjun Verma\t735 | attendees | \t340 | 46% of target | \t680\t50.0%\t\u20b993,000\t\u20b980,000 | 116% used | \t\u20b9274\t | ! | Cut / "
+ },
+ {
+  "test": "Overview recalculated with result entry (2,110 attendees)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Diagnostics flag Paid Social over budget (copilot card evidence)",
+  "pass": true,
+  "detail": "HIGH PRIORITY STOP Paid Social \u00b7 High cost, weak outcome CPA \u20b9274 is 1.9\u00d7 the \u20b9141 average; it took 33.3% of spend for 1"
+ },
+ {
+  "test": "Task validation requires title and next action",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Due-before-created rejected",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Task created and overdue vs snapshot",
+  "pass": true,
+  "detail": "rows 10->11"
+ },
+ {
+  "test": "Task reassigned + status updated",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Task marked complete (moves to the Done view)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Task persists after reload",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Campaign + entry persist after reload",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Snapshot 31 Mar: pre-event, forecast shown, 0 attendees",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Channel filter scopes KPIs to Paid Social (340 attendees)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Pipeline audit shows 3,390 raw / 20 removed / 3,370 clean check-ins",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "New target version in force (goal 2,500)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Tool console runs diagnose on live state",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "No uncaught page errors",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Command center shows 4 KPI tiles (was 10)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Command center has no duplicate diagnostics list or campaign table",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Command center pop-up is a one-line greeting naming the top alert",
+  "pass": true,
+  "detail": "Copilot \u00b7 9 alerts need attention; top one: Largest funnel drop: Confirmed (eligible) \u2192 Verified attendees (registered) \u2715 Open copilot Ask A"
+ },
+ {
+  "test": "No page overflows horizontally at 1440 px",
+  "pass": true,
+  "detail": "{}"
+ },
+ {
+  "test": "Other pages pop up only an alert about that page",
+  "pass": true,
+  "detail": "Copilot noticed on this page Paid Social \u00b7 High cost, weak outcome CPA \u20b9274 is 1.9\u00d7 the \u20b9142 average; it took 33.9% of spend for 17.7% of at"
+ },
+ {
+  "test": "No repeat pop-up when returning to a page",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "2027 plan page hides the 2025 snapshot and filters",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Filters live in one popover; active filters show as removable chips",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Data page shows one section at a time",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Tasks open on the Open view (finished tasks one click away)",
+  "pass": true,
+  "detail": "rows 10"
+ },
+ {
+  "test": "No uncaught page errors (layout)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Copilot speaks first: peek shows the top alert unprompted",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Copilot badge counts unseen alerts",
+  "pass": true,
+  "detail": "badge 9"
+ },
+ {
+  "test": "Briefing states outcome vs goal from live data",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Badge clears once alerts are seen",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Paid Social grouped into one card with STOP verdict and evidence lines",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Draft task shows an unsaved proposal with owner pre-filled",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Confirmed task is saved and the alert shows it as tracked",
+  "pass": true,
+  "detail": "rementality is unmeasured. Ask AI why Show me \u2715 \u2713 Saved as T-020 \u201cDecide scale / change / stop: Paid Social\u201d. Open Tasks"
+ },
+ {
+  "test": "Copilot task appears in Tasks, labelled 'from copilot'",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Edit impact peeks first: budget change and the new alert it causes",
+  "pass": true,
+  "detail": "Copilot recalculated Campaign C05 edited (budget: \u20b922,000 \u2192 \u20b912,000) Student Referrals: budget \u20b922,000 \u2192 \u20b912,000 \u00b7 New alert: Over campaign budget: Student Referrals \u2715 Open copilot"
+ },
+ {
+  "test": "Change card lists recalculated lines",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "'On this page' section follows the current page",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Show me opens that campaign's detail",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Pop-ups off persists: no peek after reload",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Dismissed alert stays dismissed after reload (restorable)",
+  "pass": true,
+  "detail": ""
+ },
+ {
+  "test": "Ask AI why hands the question to the analyst; without Claude it runs the starting tool",
+  "pass": true,
+  "detail": "AI growth analyst \u2715 Claude unavailable Depth Fast Standard Deep Snapshot 20 Apr 2025 Try one of these. Answers state their scope and tag each claim as observed,"
+ },
+ {
+  "test": "No uncaught page errors (copilot)",
+  "pass": true,
+  "detail": ""
+ }
+]

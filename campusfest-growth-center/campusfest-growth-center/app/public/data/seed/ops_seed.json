@@ -1,0 +1,608 @@
+{
+ "version": 1,
+ "generated_from": "Attendee Dataset.xlsx",
+ "note": "Planning assumption (not in source): targets = revised goals (15 Mar 2025) x share of identified people at 15 Mar; budget = INR 300,000 x share of net spend at 15 Mar.",
+ "campaigns": {
+  "C01": {
+   "campaign_id": "C01",
+   "origin": "source",
+   "budget_inr": 48000,
+   "target_registrations": 580,
+   "target_attendees": 400,
+   "assumption_note": "Planning assumption (not in source): targets = revised goals (15 Mar 2025) x share of identified people at 15 Mar; budget = INR 300,000 x share of net spend at 15 Mar.",
+   "notes": "",
+   "updated_by": "seed",
+   "updated_at": "2025-03-15T09:00:00"
+  },
+  "C02": {
+   "campaign_id": "C02",
+   "origin": "source",
+   "budget_inr": 105000,
+   "target_registrations": 1065,
+   "target_attendees": 735,
+   "assumption_note": "Planning assumption (not in source): targets = revised goals (15 Mar 2025) x share of identified people at 15 Mar; budget = INR 300,000 x share of net spend at 15 Mar.",
+   "notes": "",
+   "updated_by": "seed",
+   "updated_at": "2025-03-15T09:00:00"
+  },
+  "C03": {
+   "campaign_id": "C03",
+   "origin": "source",
+   "budget_inr": 68000,
+   "target_registrations": 415,
+   "target_attendees": 285,
+   "assumption_note": "Planning assumption (not in source): targets = revised goals (15 Mar 2025) x share of identified people at 15 Mar; budget = INR 300,000 x share of net spend at 15 Mar.",
+   "notes": "",
+   "updated_by": "seed",
+   "updated_at": "2025-03-15T09:00:00"
+  },
+  "C04": {
+   "campaign_id": "C04",
+   "origin": "source",
+   "budget_inr": 27000,
+   "target_registrations": 350,
+   "target_attendees": 240,
+   "assumption_note": "Planning assumption (not in source): targets = revised goals (15 Mar 2025) x share of identified people at 15 Mar; budget = INR 300,000 x share of net spend at 15 Mar.",
+   "notes": "",
+   "updated_by": "seed",
+   "updated_at": "2025-03-15T09:00:00"
+  },
+  "C05": {
+   "campaign_id": "C05",
+   "origin": "source",
+   "budget_inr": 22000,
+   "target_registrations": 285,
+   "target_attendees": 195,
+   "assumption_note": "Planning assumption (not in source): targets = revised goals (15 Mar 2025) x share of identified people at 15 Mar; budget = INR 300,000 x share of net spend at 15 Mar.",
+   "notes": "",
+   "updated_by": "seed",
+   "updated_at": "2025-03-15T09:00:00"
+  },
+  "C06": {
+   "campaign_id": "C06",
+   "origin": "source",
+   "budget_inr": 16000,
+   "target_registrations": 290,
+   "target_attendees": 200,
+   "assumption_note": "Planning assumption (not in source): targets = revised goals (15 Mar 2025) x share of identified people at 15 Mar; budget = INR 300,000 x share of net spend at 15 Mar.",
+   "notes": "",
+   "updated_by": "seed",
+   "updated_at": "2025-03-15T09:00:00"
+  },
+  "C07": {
+   "campaign_id": "C07",
+   "origin": "source",
+   "budget_inr": 14000,
+   "target_registrations": 215,
+   "target_attendees": 145,
+   "assumption_note": "Planning assumption (not in source): targets = revised goals (15 Mar 2025) x share of identified people at 15 Mar; budget = INR 300,000 x share of net spend at 15 Mar.",
+   "notes": "",
+   "updated_by": "seed",
+   "updated_at": "2025-03-15T09:00:00"
+  }
+ },
+ "tasks": {
+  "T-015": {
+   "task_id": "T-015",
+   "title": "Onboard 10 more partner colleges",
+   "description": "Extend college-partnership MoUs to 10 additional colleges' fest committees.",
+   "campaign_id": "C04",
+   "owner_id": "T03",
+   "priority": "high",
+   "status": "done",
+   "due_date": "2025-03-05",
+   "created_date": "2025-02-20",
+   "next_action": "Done: MoUs signed",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-02-20",
+     "status": "todo",
+     "at": "2025-02-20T09:00:00"
+    },
+    {
+     "date": "2025-02-21",
+     "status": "in_progress",
+     "at": "2025-02-21T18:00:00"
+    },
+    {
+     "date": "2025-03-04",
+     "status": "done",
+     "at": "2025-03-04T18:00:00"
+    }
+   ],
+   "created_at": "2025-02-20T09:00:00",
+   "updated_at": "2025-03-04T18:00:00"
+  },
+  "T-016": {
+   "task_id": "T-016",
+   "title": "Creator brief v2 with tracked links",
+   "description": "Re-brief creators with unique tracked registration links.",
+   "campaign_id": "C03",
+   "owner_id": "T05",
+   "priority": "medium",
+   "status": "done",
+   "due_date": "2025-03-12",
+   "created_date": "2025-03-03",
+   "next_action": "Done (2 days late)",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-03-03",
+     "status": "todo",
+     "at": "2025-03-03T09:00:00"
+    },
+    {
+     "date": "2025-03-05",
+     "status": "in_progress",
+     "at": "2025-03-05T18:00:00"
+    },
+    {
+     "date": "2025-03-14",
+     "status": "done",
+     "at": "2025-03-14T18:00:00"
+    }
+   ],
+   "created_at": "2025-03-03T09:00:00",
+   "updated_at": "2025-03-14T18:00:00"
+  },
+  "T-017": {
+   "task_id": "T-017",
+   "title": "Referral link QA for duplicate sign-ups",
+   "description": "Check referral links do not create duplicate registrations for one person.",
+   "campaign_id": "C05",
+   "owner_id": "T06",
+   "priority": "medium",
+   "status": "done",
+   "due_date": "2025-03-17",
+   "created_date": "2025-03-10",
+   "next_action": "Done",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-03-10",
+     "status": "todo",
+     "at": "2025-03-10T09:00:00"
+    },
+    {
+     "date": "2025-03-17",
+     "status": "done",
+     "at": "2025-03-17T18:00:00"
+    }
+   ],
+   "created_at": "2025-03-10T09:00:00",
+   "updated_at": "2025-03-17T18:00:00"
+  },
+  "T-018": {
+   "task_id": "T-018",
+   "title": "Re-plan budget to revised INR 3.0L",
+   "description": "Update channel budgets after the 15 Mar revised plan.",
+   "campaign_id": null,
+   "owner_id": "T04",
+   "priority": "high",
+   "status": "done",
+   "due_date": "2025-03-15",
+   "created_date": "2025-03-12",
+   "next_action": "Done",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-03-12",
+     "status": "todo",
+     "at": "2025-03-12T09:00:00"
+    },
+    {
+     "date": "2025-03-15",
+     "status": "done",
+     "at": "2025-03-15T18:00:00"
+    }
+   ],
+   "created_at": "2025-03-12T09:00:00",
+   "updated_at": "2025-03-15T18:00:00"
+  },
+  "T-010": {
+   "task_id": "T-010",
+   "title": "Fix Paid Social landing-page drop-off",
+   "description": "Paid Social identified->registration lags other channels; simplify the form for paid traffic.",
+   "campaign_id": "C02",
+   "owner_id": "T04",
+   "priority": "high",
+   "status": "done",
+   "due_date": "2025-03-28",
+   "created_date": "2025-03-18",
+   "next_action": "Done (late)",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-03-18",
+     "status": "todo",
+     "at": "2025-03-18T09:00:00"
+    },
+    {
+     "date": "2025-03-19",
+     "status": "in_progress",
+     "at": "2025-03-19T18:00:00"
+    },
+    {
+     "date": "2025-03-30",
+     "status": "done",
+     "at": "2025-03-30T18:00:00"
+    }
+   ],
+   "created_at": "2025-03-18T09:00:00",
+   "updated_at": "2025-03-30T18:00:00"
+  },
+  "T-011": {
+   "task_id": "T-011",
+   "title": "Reconfirmation push for unconfirmed registrations",
+   "description": "WhatsApp + email reconfirmation for 'interested' registrations older than 5 days.",
+   "campaign_id": "C02",
+   "owner_id": "T04",
+   "priority": "medium",
+   "status": "done",
+   "due_date": "2025-04-06",
+   "created_date": "2025-04-01",
+   "next_action": "Done",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-04-01",
+     "status": "todo",
+     "at": "2025-04-01T09:00:00"
+    },
+    {
+     "date": "2025-04-02",
+     "status": "in_progress",
+     "at": "2025-04-02T18:00:00"
+    },
+    {
+     "date": "2025-04-07",
+     "status": "done",
+     "at": "2025-04-07T18:00:00"
+    }
+   ],
+   "created_at": "2025-04-01T09:00:00",
+   "updated_at": "2025-04-07T18:00:00"
+  },
+  "T-008": {
+   "task_id": "T-008",
+   "title": "Gate scanner rehearsal",
+   "description": "Dry-run scanner + manual fallback; verify 'verified' flag on admission.",
+   "campaign_id": null,
+   "owner_id": "T06",
+   "priority": "high",
+   "status": "done",
+   "due_date": "2025-04-10",
+   "created_date": "2025-04-05",
+   "next_action": "Done",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-04-05",
+     "status": "todo",
+     "at": "2025-04-05T09:00:00"
+    },
+    {
+     "date": "2025-04-10",
+     "status": "done",
+     "at": "2025-04-10T18:00:00"
+    }
+   ],
+   "created_at": "2025-04-05T09:00:00",
+   "updated_at": "2025-04-10T18:00:00"
+  },
+  "T-007": {
+   "task_id": "T-007",
+   "title": "Day-before reminder broadcast",
+   "description": "Send QR pass + travel info to all confirmed registrants.",
+   "campaign_id": "C01",
+   "owner_id": "T03",
+   "priority": "high",
+   "status": "done",
+   "due_date": "2025-04-11",
+   "created_date": "2025-04-08",
+   "next_action": "Done",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-04-08",
+     "status": "todo",
+     "at": "2025-04-08T09:00:00"
+    },
+    {
+     "date": "2025-04-11",
+     "status": "done",
+     "at": "2025-04-11T18:00:00"
+    }
+   ],
+   "created_at": "2025-04-08T09:00:00",
+   "updated_at": "2025-04-11T18:00:00"
+  },
+  "T-002": {
+   "task_id": "T-002",
+   "title": "No-show analysis for Paid Social registrants",
+   "description": "Paid Social confirmed->attended is far below other channels; quantify and propose fixes for next edition.",
+   "campaign_id": "C02",
+   "owner_id": "T04",
+   "priority": "high",
+   "status": "in_progress",
+   "due_date": "2025-04-18",
+   "created_date": "2025-04-14",
+   "next_action": "Pull confirmed-vs-attended by registration week",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-04-14",
+     "status": "todo",
+     "at": "2025-04-14T09:00:00"
+    },
+    {
+     "date": "2025-04-15",
+     "status": "in_progress",
+     "at": "2025-04-15T18:00:00"
+    }
+   ],
+   "created_at": "2025-04-14T09:00:00",
+   "updated_at": "2025-04-15T18:00:00"
+  },
+  "T-004": {
+   "task_id": "T-004",
+   "title": "Referral reward fulfilment",
+   "description": "Ship referral rewards to verified referrers only.",
+   "campaign_id": "C05",
+   "owner_id": "T06",
+   "priority": "high",
+   "status": "todo",
+   "due_date": "2025-04-17",
+   "created_date": "2025-04-14",
+   "next_action": "Export verified referrers list",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-04-14",
+     "status": "todo",
+     "at": "2025-04-14T09:00:00"
+    }
+   ],
+   "created_at": "2025-04-14T09:00:00",
+   "updated_at": "2025-04-14T09:00:00"
+  },
+  "T-005": {
+   "task_id": "T-005",
+   "title": "Ambassador leaderboard payouts",
+   "description": "Pay ambassadors on verified attendance, not registrations.",
+   "campaign_id": "C01",
+   "owner_id": "T03",
+   "priority": "medium",
+   "status": "todo",
+   "due_date": "2025-04-19",
+   "created_date": "2025-04-14",
+   "next_action": "Join leaderboard to verified admissions",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-04-14",
+     "status": "todo",
+     "at": "2025-04-14T09:00:00"
+    }
+   ],
+   "created_at": "2025-04-14T09:00:00",
+   "updated_at": "2025-04-14T09:00:00"
+  },
+  "T-003": {
+   "task_id": "T-003",
+   "title": "Partner-college feedback & renewal intent",
+   "description": "Collect feedback from partner colleges and intent for next edition.",
+   "campaign_id": "C04",
+   "owner_id": "T03",
+   "priority": "medium",
+   "status": "todo",
+   "due_date": "2025-04-25",
+   "created_date": "2025-04-14",
+   "next_action": "Send 5-question form to college coordinators",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-04-14",
+     "status": "todo",
+     "at": "2025-04-14T09:00:00"
+    }
+   ],
+   "created_at": "2025-04-14T09:00:00",
+   "updated_at": "2025-04-14T09:00:00"
+  },
+  "T-006": {
+   "task_id": "T-006",
+   "title": "Post-event attendee survey",
+   "description": "Survey verified attendees (NPS, discovery source, travel).",
+   "campaign_id": "C06",
+   "owner_id": "T04",
+   "priority": "medium",
+   "status": "todo",
+   "due_date": "2025-04-21",
+   "created_date": "2025-04-14",
+   "next_action": "Draft survey",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-04-14",
+     "status": "todo",
+     "at": "2025-04-14T09:00:00"
+    }
+   ],
+   "created_at": "2025-04-14T09:00:00",
+   "updated_at": "2025-04-14T09:00:00"
+  },
+  "T-014": {
+   "task_id": "T-014",
+   "title": "Community group thank-you & photo share",
+   "description": "Share photos with community groups that brought members.",
+   "campaign_id": "C07",
+   "owner_id": "T05",
+   "priority": "low",
+   "status": "done",
+   "due_date": "2025-04-16",
+   "created_date": "2025-04-14",
+   "next_action": "Done",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-04-14",
+     "status": "todo",
+     "at": "2025-04-14T09:00:00"
+    },
+    {
+     "date": "2025-04-16",
+     "status": "done",
+     "at": "2025-04-16T18:00:00"
+    }
+   ],
+   "created_at": "2025-04-14T09:00:00",
+   "updated_at": "2025-04-16T18:00:00"
+  },
+  "T-009": {
+   "task_id": "T-009",
+   "title": "Creator content rights for recap reel",
+   "description": "Clear usage rights before publishing recap.",
+   "campaign_id": "C03",
+   "owner_id": "T05",
+   "priority": "low",
+   "status": "blocked",
+   "due_date": "2025-04-24",
+   "created_date": "2025-04-15",
+   "next_action": "Waiting on 2 creators' consent",
+   "notes": "Blocked: consent pending",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-04-15",
+     "status": "todo",
+     "at": "2025-04-15T09:00:00"
+    },
+    {
+     "date": "2025-04-16",
+     "status": "blocked",
+     "at": "2025-04-16T18:00:00"
+    }
+   ],
+   "created_at": "2025-04-15T09:00:00",
+   "updated_at": "2025-04-16T18:00:00"
+  },
+  "T-001": {
+   "task_id": "T-001",
+   "title": "Reconcile post-event vendor credits",
+   "description": "Match post-event ledger credits to vendor invoices.",
+   "campaign_id": "C03",
+   "owner_id": "T05",
+   "priority": "medium",
+   "status": "todo",
+   "due_date": "2025-04-22",
+   "created_date": "2025-04-16",
+   "next_action": "Match MD-C03-0416 to invoice",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-04-16",
+     "status": "todo",
+     "at": "2025-04-16T09:00:00"
+    }
+   ],
+   "created_at": "2025-04-16T09:00:00",
+   "updated_at": "2025-04-16T09:00:00"
+  },
+  "T-013": {
+   "task_id": "T-013",
+   "title": "Waitlist release rules for next edition",
+   "description": "88 registrations ended waitlisted; define backfill rules when people cancel.",
+   "campaign_id": null,
+   "owner_id": "T06",
+   "priority": "low",
+   "status": "todo",
+   "due_date": "2025-04-30",
+   "created_date": "2025-04-17",
+   "next_action": "Draft rule: release within 24h of a cancellation",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-04-17",
+     "status": "todo",
+     "at": "2025-04-17T09:00:00"
+    }
+   ],
+   "created_at": "2025-04-17T09:00:00",
+   "updated_at": "2025-04-17T09:00:00"
+  },
+  "T-012": {
+   "task_id": "T-012",
+   "title": "Draft 2027 Bengaluru partnership pipeline",
+   "description": "Build the 57-college target list for CampusFest 2027 Bengaluru.",
+   "campaign_id": "C04",
+   "owner_id": "T03",
+   "priority": "high",
+   "status": "todo",
+   "due_date": "2025-05-02",
+   "created_date": "2025-04-18",
+   "next_action": "List colleges within 10 min of a metro station",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-04-18",
+     "status": "todo",
+     "at": "2025-04-18T09:00:00"
+    }
+   ],
+   "created_at": "2025-04-18T09:00:00",
+   "updated_at": "2025-04-18T09:00:00"
+  },
+  "T-019": {
+   "task_id": "T-019",
+   "title": "Shortlist Bengaluru venues near metro",
+   "description": "Venue capacity must keep peak on-site crowd under 5,000.",
+   "campaign_id": null,
+   "owner_id": null,
+   "priority": "medium",
+   "status": "todo",
+   "due_date": "2025-05-10",
+   "created_date": "2025-04-19",
+   "next_action": "Assign an owner",
+   "notes": "",
+   "source": "seed",
+   "history": [
+    {
+     "date": "2025-04-19",
+     "status": "todo",
+     "at": "2025-04-19T09:00:00"
+    }
+   ],
+   "created_at": "2025-04-19T09:00:00",
+   "updated_at": "2025-04-19T09:00:00"
+  }
+ },
+ "entries": {},
+ "targets": {},
+ "owners": {},
+ "settings": {
+  "showup_prior": 0.7,
+  "walkin_share": 0.05,
+  "registration_close": "2025-04-11",
+  "runrate_days": 14,
+  "beta": 0.7
+ }
+}

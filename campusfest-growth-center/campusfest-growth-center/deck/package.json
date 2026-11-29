@@ -1,0 +1,7 @@
+{
+  "name": "campusfest-deck",
+  "private": true,
+  "description": "Builds RISA_Growth_Strategy.pptx from ../model/growth_model.json",
+  "scripts": { "build": "node build_deck.js" },
+  "dependencies": { "pptxgenjs": "4.0.1" }
+}

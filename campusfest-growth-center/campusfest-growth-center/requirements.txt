@@ -1,0 +1,6 @@
+# Data pipeline, growth model and audits
+pandas>=2.0
+openpyxl>=3.1
+# Browser tests and screenshots (then: python -m playwright install chromium)
+playwright>=1.45
+pillow>=10.0

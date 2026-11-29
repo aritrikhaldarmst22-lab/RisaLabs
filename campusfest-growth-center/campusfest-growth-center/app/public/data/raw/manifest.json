@@ -1,0 +1,50 @@
+{
+  "source": "Attendee Dataset.xlsx (RISA Labs Growth APM assignment, synthetic CampusFest 2025)",
+  "conversion": "lossless sheet->JSON; timestamps IST naive ISO; empty rows dropped; no records altered",
+  "tables": {
+    "event": {
+      "rows": 1,
+      "file": "data/raw/event.json"
+    },
+    "targets": {
+      "rows": 2,
+      "file": "data/raw/targets.json"
+    },
+    "campaigns": {
+      "rows": 7,
+      "file": "data/raw/campaigns.json"
+    },
+    "campaign_daily": {
+      "rows": 483,
+      "file": "data/raw/campaign_daily.json"
+    },
+    "people": {
+      "rows": 3685,
+      "file": "data/raw/people.json"
+    },
+    "lead_interactions": {
+      "rows": 11650,
+      "file": "data/raw/lead_interactions.json"
+    },
+    "registrations": {
+      "rows": 2840,
+      "file": "data/raw/registrations.json"
+    },
+    "registration_history": {
+      "rows": 5911,
+      "file": "data/raw/registration_history.json"
+    },
+    "checkins": {
+      "rows": 3390,
+      "file": "data/raw/checkins.json"
+    },
+    "readme": {
+      "rows": 8,
+      "file": "data/raw/readme.json"
+    },
+    "field_guide": {
+      "rows": 86,
+      "file": "data/raw/field_guide.json"
+    }
+  }
+}
